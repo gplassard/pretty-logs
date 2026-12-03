@@ -9,7 +9,7 @@
     "projen": "node .projenrc.js"
   },
   "devDependencies": {
-    "@gplassard/projen-extensions": "^0.1.86",
-    "projen": "^0.104.21"
+    "@gplassard/projen-extensions": "^0.1.99",
+    "projen": "^0.105.15"
   }
 }
